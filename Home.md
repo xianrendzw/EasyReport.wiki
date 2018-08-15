@@ -10,11 +10,11 @@ EasyReport是一个简单易用的Web报表工具,它的主要功能是把SQL语
 ## 2.安装与部署(Installation & Deployment)
 ### 2.1 从源代码安装(From Source Code)
 	首先确定安装好jdk1.8与maven3，并配置好maven仓库，然后按如下步骤操作：
-	<pre>
+
 		step1:git clone https://github.com/xianrendzw/EasyReport.git
 		step2:cd yourgitrepository/EasyReport
 		step3:修改 EasyReport/easyreport-web/src/main/filters/${env}.properties 数据库连接的用户名与密码
 		step4:mv -DskipTests package
 		step5:mvn spring-boot:run -pl easyreport-web 运行
 		step6:通过localhost:8080访问
-	</pre>
+
